@@ -1,0 +1,8 @@
+{
+  "name": "radio-metadata",
+  "version": "1.0.0",
+  "dependencies": {
+    "icy": "^2.1.0",
+    "node-fetch": "^2.6.7"
+  }
+}
